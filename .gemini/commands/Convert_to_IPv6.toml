@@ -1,0 +1,3 @@
+name = "Convert_to_IPv6"
+description = "Converts IPv4 configuration files to IPv6."
+command = "python3 /home/matt/PycharmProjects/IPv6_conversion_tool/main.py"

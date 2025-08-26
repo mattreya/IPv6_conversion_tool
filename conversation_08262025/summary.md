@@ -31,3 +31,7 @@ The primary goal of this project is to create a tool that can take network confi
 The project is in a good state. The `main.py` script can successfully convert a sample Cisco configuration file containing `ip address`, `ip route`, and `access-list` commands. 
 
 The conversion logic for subnet masks and ACL wildcards is still basic and could be a focus for future improvements.
+
+### Slash Command
+
+- A new Gemini CLI slash command, `/Convert_to_IPv6`, was created to execute the conversion script directly from the Gemini CLI.
